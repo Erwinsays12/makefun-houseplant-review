@@ -12,7 +12,7 @@ The line was chosen from a pool of 24 candidates across 10 different humour mech
 python3 main.py
 ```
 
-Writes `/output/entry.txt` (84 characters, one line, UTF-8).
+Writes `/output/entry.txt` (86 characters, one line, UTF-8).
 
 ## License
 
